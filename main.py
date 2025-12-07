@@ -22,7 +22,7 @@ now: _dt = _dt.now()
 
 
 def generate_text_log(key: _Any):
-    with open("./out/key_log.txt", "w+") as KEYs:
+    with open("./out/key_log.txt", "w+"g) as KEYs:
         KEYs.write(key)
 
 
